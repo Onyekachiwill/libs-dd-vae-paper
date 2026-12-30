@@ -1,0 +1,14 @@
+\begin{tabular}{lccccccc}
+\toprule
+ & \multicolumn{6}{c}{In-distribution test set ($n=2000$)} & OOD lines \\
+\cmidrule(lr){2-7}\cmidrule(lr){8-8}
+Method & $\epsilon_L\downarrow$ & $\epsilon_B\downarrow$ & SNR (dB)$\uparrow$ & $\delta_A$ all$\downarrow$ & $\delta_A$ weak$\downarrow$ & F1$\uparrow$ & $\epsilon_L\downarrow$ \\
+\midrule
+DD-VAE (ours) & 0.113 & 0.010 & 18.9 & 0.107 & 0.392 & 0.799 & 0.149 \\
+DAE (ablation) & \textbf{0.103} & \textbf{0.009} & \textbf{19.8} & \textbf{0.102} & 0.384 & \textbf{0.832} & 0.134 \\
+Wavelet + ALS & 0.169 & 0.034 & 15.4 & 0.160 & 0.307 & 0.523 & 0.134 \\
+Wavelet + airPLS & 0.170 & 0.035 & 15.4 & 0.161 & 0.299 & 0.526 & \textbf{0.132} \\
+SG + ALS & 0.225 & 0.034 & 13.0 & 0.125 & \textbf{0.233} & 0.320 & 0.153 \\
+SG + airPLS & 0.237 & 0.037 & 12.5 & 0.130 & 0.258 & 0.316 & 0.169 \\
+\bottomrule
+\end{tabular}

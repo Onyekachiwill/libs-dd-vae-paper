@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+data/
+results/baseline_cache/
+.DS_Store

@@ -1,0 +1,15 @@
+\begin{tabular}{lccccc}
+\toprule
+Method & $R^2$ & Slope (counts per unit $c$) & LOD$_{\mathrm{blank}}$ (\%) & LOD$_{\mathrm{reg}}$ (\%) & RSD at $c=2\%$ (\%) \\
+\midrule
+Noiseless lines (reference) & 0.9929 & 19411 & 0.002 & 0.75 & 6.0 \\
+\midrule
+DD-VAE (ours) & 0.8881 & 20064 & 0.352 & 3.15 & 86.9 \\
+DAE (ablation) & 0.8855 & 19743 & 0.205 & 3.19 & 99.6 \\
+Wavelet + ALS & 0.8504 & 16068 & 1.377 & 3.72 & 61.0 \\
+Wavelet + airPLS & 0.8581 & 16346 & 1.517 & 3.61 & 51.4 \\
+SG + ALS & 0.8411 & 16440 & 2.336 & 3.86 & 43.7 \\
+SG + airPLS & 0.7458 & 16076 & 2.849 & 5.18 & 73.3 \\
+Raw, local baseline & 0.6271 & 19631 & 5.419 & 6.84 & 168.9 \\
+\bottomrule
+\end{tabular}

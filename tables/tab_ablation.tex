@@ -1,0 +1,10 @@
+\begin{tabular}{lccccccc}
+\toprule
+Model & Rate (nats) & Val. $\epsilon_L$ & $\epsilon_L$ & $\epsilon_B$ & $\delta_A$ weak & Bias weak (\%) & F1 \\
+\midrule
+DAE ($\beta=0$) & -- & 0.107 & 0.103 & 0.009 & 0.384 & -33.4 & 0.832 \\
+DD-VAE, $\beta=0.1$$^{\ast}$ & 1500 & 0.117 & 0.113 & 0.010 & 0.392 & -26.3 & 0.799 \\
+DD-VAE, $\beta=1$ & 510 & 0.147 & 0.140 & 0.010 & 0.697 & -68.4 & 0.751 \\
+DD-VAE, $\beta=10$ & 239 & 0.224 & 0.217 & 0.020 & 0.927 & -92.6 & 0.620 \\
+\bottomrule
+\end{tabular}

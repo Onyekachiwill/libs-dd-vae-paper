@@ -1,0 +1,10 @@
+\begin{tabular}{llll}
+\toprule
+Pipeline & Denoiser settings & Background settings & Val. $\epsilon_L$ \\
+\midrule
+SG + ALS & window=3, order=2 & lam=1e+07, p=0.5 & 0.297 \\
+SG + airPLS & window=3, order=2 & lam=1e+08, n\_iter=1 & 0.298 \\
+Wavelet + ALS & wavelet=sym8, level=3, thr\_scale=0.25 & lam=1e+07, p=0.5 & 0.213 \\
+Wavelet + airPLS & wavelet=sym8, level=3, thr\_scale=0.25 & lam=1e+07, n\_iter=1 & 0.217 \\
+\bottomrule
+\end{tabular}

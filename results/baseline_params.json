@@ -1,0 +1,102 @@
+{
+ "SG+ALS": {
+  "denoiser": "SG",
+  "background": "ALS",
+  "dn_kw": {
+   "window": 3,
+   "order": 2
+  },
+  "bg_kw": {
+   "lam": 10000000.0,
+   "p": 0.5
+  },
+  "val_median_rel_err_L": 0.29713326097416237,
+  "grid_best": {
+   "dn_kw": {
+    "window": 5,
+    "order": 2
+   },
+   "bg_kw": {
+    "lam": 10000000.0,
+    "p": 0.2
+   },
+   "val_median_rel_err_L": 0.39084217505044605
+  }
+ },
+ "SG+airPLS": {
+  "denoiser": "SG",
+  "background": "airPLS",
+  "dn_kw": {
+   "window": 3,
+   "order": 2
+  },
+  "bg_kw": {
+   "lam": 100000000.0,
+   "n_iter": 1
+  },
+  "val_median_rel_err_L": 0.2979323481088493,
+  "grid_best": {
+   "dn_kw": {
+    "window": 5,
+    "order": 2
+   },
+   "bg_kw": {
+    "lam": 10000000.0,
+    "n_iter": 1
+   },
+   "val_median_rel_err_L": 0.359424984425156
+  }
+ },
+ "Wavelet+ALS": {
+  "denoiser": "Wavelet",
+  "background": "ALS",
+  "dn_kw": {
+   "wavelet": "sym8",
+   "level": 3,
+   "thr_scale": 0.25
+  },
+  "bg_kw": {
+   "lam": 10000000.0,
+   "p": 0.5
+  },
+  "val_median_rel_err_L": 0.2134558159640347,
+  "grid_best": {
+   "dn_kw": {
+    "wavelet": "sym8",
+    "level": 4,
+    "thr_scale": 0.5
+   },
+   "bg_kw": {
+    "lam": 1000000.0,
+    "p": 0.2
+   },
+   "val_median_rel_err_L": 0.2443166677254818
+  }
+ },
+ "Wavelet+airPLS": {
+  "denoiser": "Wavelet",
+  "background": "airPLS",
+  "dn_kw": {
+   "wavelet": "sym8",
+   "level": 3,
+   "thr_scale": 0.25
+  },
+  "bg_kw": {
+   "lam": 10000000.0,
+   "n_iter": 1
+  },
+  "val_median_rel_err_L": 0.21691419618388136,
+  "grid_best": {
+   "dn_kw": {
+    "wavelet": "sym8",
+    "level": 4,
+    "thr_scale": 0.25
+   },
+   "bg_kw": {
+    "lam": 10000000.0,
+    "n_iter": 1
+   },
+   "val_median_rel_err_L": 0.21716733370105423
+  }
+ }
+}
